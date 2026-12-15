@@ -9,8 +9,8 @@ console.log("Hello from Developer Bb");
 
 console.log("Hello from GitHub");
 
-function userProfile() {
-    console.log("User Profile Features");
+function useProfile(){
+    console.log("User profile feature");
 }
 
 userProfile();
